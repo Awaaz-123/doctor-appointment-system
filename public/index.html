@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Book Appointment - Dr Balkees</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main class="container">
+    <h1>Dr. Balkees — Appointment Booking</h1>
+
+    <form id="bookingForm" class="card">
+      <label>Patient Full Name
+        <input type="text" id="name" required />
+      </label>
+
+      <label>Phone Number
+        <input type="tel" id="phone" placeholder="10 digits" required />
+      </label>
+
+      <label>Email Address
+        <input type="email" id="email" required />
+      </label>
+
+      <label>Select Doctor
+        <select id="doctor" required>
+          <option value="">--Choose Doctor--</option>
+          <option value="Balkees">Dr. Balkees</option>
+        </select>
+      </label>
+
+      <label>Appointment Date
+        <input type="date" id="date" required />
+      </label>
+
+      <label>Appointment Time
+        <select id="time" required>
+          <option value="">--Select date first--</option>
+        </select>
+      </label>
+
+      <label>Additional Information
+        <textarea id="message" rows="3"></textarea>
+      </label>
+
+      <button type="submit" id="submitBtn">Book Appointment</button>
+    </form>
+
+    <section id="result" class="card hidden"></section>
+
+    <footer>
+      <a href="/doctor.html" class="doctor-link">Doctor dashboard →</a>
+    </footer>
+  </main>
+
+  <script src="main.js"></script>
+</body>
+</html>

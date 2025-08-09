@@ -1,0 +1,44 @@
+{
+  "appointments": [
+    {
+      "id": "me37kih6192",
+      "name": "1234",
+      "phone": "9037407267",
+      "email": "ar@gmail.com",
+      "doctor": "Balkees",
+      "date": "2025-08-12",
+      "time": "17:00",
+      "message": "fever",
+      "token": 1,
+      "createdAt": "2025-08-08T19:17:55.722Z"
+    },
+    {
+      "id": "me383gt3536",
+      "name": "kjhgfds",
+      "phone": "9037407267",
+      "email": "parthuv@gmal.com",
+      "doctor": "Balkees",
+      "date": "2025-08-15",
+      "time": "11:00",
+      "message": "",
+      "token": 1,
+      "createdAt": "2025-08-08T19:32:40.023Z"
+    },
+    {
+      "id": "me3897ly295",
+      "name": "vvvf",
+      "phone": "2345678901",
+      "email": "fcg@gmail.com",
+      "doctor": "Balkees",
+      "date": "2025-08-12",
+      "time": "17:00",
+      "message": "",
+      "token": 2,
+      "createdAt": "2025-08-08T19:37:08.038Z"
+    }
+  ],
+  "unavailableDates": [
+    "2025-08-13",
+    "2025-08-15"
+  ]
+}

@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width,initial-scale=1" />
+<title>Doctor Dashboard - Dr Balkees</title>
+<link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main class="container">
+    <h1>Doctor Dashboard — Dr. Balkees</h1>
+
+    <div class="controls card">
+      <label>Choose Date
+        <input type="date" id="date" />
+      </label>
+      <label>Doctor
+        <select id="doctor">
+          <option value="Balkees">Dr. Balkees</option>
+        </select>
+      </label>
+      <button id="loadBtn">Load Bookings</button>
+      <button id="cancelAllBtn" class="danger">Cancel All Appointments (Emergency)</button>
+
+      <h2>Set Doctor Unavailable Dates</h2>
+      <label>Pick Date
+        <input type="date" id="unavailDate" />
+      </label>
+      <button id="addUnavailableBtn">Add to Unavailable</button>
+      <ul id="unavailableList"></ul>
+    </div>
+
+    <section id="list" class="card">
+      <h2>Bookings</h2>
+      <div id="bookingsContainer">Choose a date and click "Load Bookings"</div>
+    </section>
+
+    <footer>
+      <a href="/" class="back-link">Back to booking page →</a>
+    </footer>
+  </main>
+
+<script src="doctor.js"></script>
+</body>
+</html>
